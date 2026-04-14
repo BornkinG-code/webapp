@@ -1,0 +1,2 @@
+body{font-family:monospace;font-size:12px} .print-wrap{width:300px;margin:0 auto} h3,h4,p{margin:4px 0;text-align:center} .line{display:flex;justify-content:space-between} table{width:100%;border-collapse:collapse} th,td{font-size:12px;padding:2px 0;text-align:left} th:last-child,td:last-child{text-align:right}
+@media print{button{display:none}}

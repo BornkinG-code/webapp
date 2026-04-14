@@ -1,0 +1,11 @@
+# Runtime/generated artifacts
+assets/uploads/*
+!assets/uploads/.gitkeep
+assets/qr/*
+!assets/qr/.gitkeep
+assets/sounds/*
+!assets/sounds/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
